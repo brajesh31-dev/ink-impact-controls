@@ -74,6 +74,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Drawer Trigger | npm install @brajesh31-dev/ink-drawer-trigger |
 | Modal Confirm | npm install @brajesh31-dev/ink-modal-confirm |
 
+| Tooltip Pop | npm install @brajesh31-dev/ink-tooltip-pop |
+| Popover Toggle | npm install @brajesh31-dev/ink-popover-toggle |
+| Step Progress | npm install @brajesh31-dev/ink-step-progress |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
