@@ -489,5 +489,23 @@ export const ITEMS=[
     "tag": "ink-list-selection",
     "title": "List Selection",
     "description": "CHK stamps genuine selected items into the compact selection tray."
+  },
+  {
+    "slug": "ink-keyboard-shortcut-recorder",
+    "tag": "ink-keyboard-shortcut-recorder",
+    "title": "Keyboard Shortcut Recorder",
+    "description": "REC/WAIT captures an explicitly armed, focused local shortcut without global listeners."
+  },
+  {
+    "slug": "ink-export-action",
+    "tag": "ink-export-action",
+    "title": "Export Action",
+    "description": "SHOO! requests a real local JSON download with bytes matching the visible preview."
+  },
+  {
+    "slug": "ink-final-action-review",
+    "tag": "ink-final-action-review",
+    "title": "Final Action Review",
+    "description": "WAIT/CHECK/DONE follows an explicit local review, confirmation, cancellation and undo."
   }
 ];
