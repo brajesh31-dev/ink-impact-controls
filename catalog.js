@@ -35,5 +35,23 @@ export const ITEMS=[
     "tag": "ink-fold-check",
     "title": "Fold Check",
     "description": "A native checkbox that folds its paper lettering back to reveal a real selected check."
+  },
+  {
+    "slug": "ink-split-confirm",
+    "tag": "ink-split-confirm",
+    "title": "Split Confirm",
+    "description": "YES! and NO! become competing angled comic panels as one native radio is selected."
+  },
+  {
+    "slug": "ink-press-hold",
+    "tag": "ink-press-hold",
+    "title": "Press Hold",
+    "description": "Hold a real button to charge the lettering and release to trigger a local activation."
+  },
+  {
+    "slug": "ink-double-tap-action",
+    "tag": "ink-double-tap-action",
+    "title": "Double Tap Action",
+    "description": "A two-beat TAP/BAM! sequence requires two actual presses before recording an activation."
   }
 ];
