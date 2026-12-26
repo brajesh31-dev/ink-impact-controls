@@ -272,5 +272,23 @@ export const ITEMS=[
     "tag": "ink-motion-tabs",
     "title": "Motion Tabs",
     "description": "A SWISH stroke travels below accessible tabs, with independent slot content."
+  },
+  {
+    "slug": "ink-breadcrumb-jump",
+    "tag": "ink-breadcrumb-jump",
+    "title": "Breadcrumb Jump",
+    "description": "ZIP! underlines the chosen local breadcrumb level and updates the actual location state."
+  },
+  {
+    "slug": "ink-pagination-flip",
+    "tag": "ink-pagination-flip",
+    "title": "Pagination Flip",
+    "description": "The page number pivots like a comic leaf on actual next and previous actions."
+  },
+  {
+    "slug": "ink-mobile-menu",
+    "tag": "ink-mobile-menu",
+    "title": "Mobile Menu",
+    "description": "FWIP/KRAK follows the real navigation disclosure as three bars turn into a cross."
   }
 ];
