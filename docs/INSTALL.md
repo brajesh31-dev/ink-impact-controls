@@ -34,6 +34,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Focus Radio Group | npm install @brajesh31-dev/ink-focus-radio-group |
 | Rating Stars | npm install @brajesh31-dev/ink-rating-stars |
 
+| Color Swatch | npm install @brajesh31-dev/ink-color-swatch |
+| Two-option Flip | npm install @brajesh31-dev/ink-two-option-flip |
+| Three-way Mode Switch | npm install @brajesh31-dev/ink-three-way-mode-switch |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
