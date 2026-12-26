@@ -42,7 +42,10 @@
     "./ink-twin-handle-range": "./controls/ink-twin-handle-range.js",
     "./ink-volume-range": "./controls/ink-volume-range.js",
     "./ink-zoom-range": "./controls/ink-zoom-range.js",
-    "./ink-percent-dial": "./controls/ink-percent-dial.js"
+    "./ink-percent-dial": "./controls/ink-percent-dial.js",
+    "./ink-drag-split-compare": "./controls/ink-drag-split-compare.js",
+    "./ink-bounded-counter": "./controls/ink-bounded-counter.js",
+    "./ink-quantity-stepper": "./controls/ink-quantity-stepper.js"
   },
   "files": [
     "controls",
