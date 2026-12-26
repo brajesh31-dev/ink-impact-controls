@@ -94,4 +94,8 @@
 | Inline Number Edit | Native numeric input with commit | STAMP/CHK marks committed value | Escape discards draft |
 | Date Choice | Native date input | FLIP turns real day | clearing removes day |
 
+| Time Choice | Native time input | TIK TAK clock follows real hands | exact time selection |
+| Dismiss Notice | Dismiss/undo buttons | PING exits and REWIND restores | retains notice |
+| Progress Bar | ARIA progressbar and bounded controls | ZOOM/DONE tracks true progress | can decrease |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
