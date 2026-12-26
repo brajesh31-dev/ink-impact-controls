@@ -63,7 +63,10 @@
     "./ink-modal-confirm": "./controls/ink-modal-confirm.js",
     "./ink-tooltip-pop": "./controls/ink-tooltip-pop.js",
     "./ink-popover-toggle": "./controls/ink-popover-toggle.js",
-    "./ink-step-progress": "./controls/ink-step-progress.js"
+    "./ink-step-progress": "./controls/ink-step-progress.js",
+    "./ink-carousel-controls": "./controls/ink-carousel-controls.js",
+    "./ink-back-to-top": "./controls/ink-back-to-top.js",
+    "./ink-character-counter": "./controls/ink-character-counter.js"
   },
   "files": [
     "controls",
