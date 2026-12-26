@@ -10,6 +10,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Impact Check | npm install @brajesh31-dev/ink-impact-check |
 | Slash Range | npm install @brajesh31-dev/ink-slash-range |
 
+| Ink Stamp Button | npm install @brajesh31-dev/ink-stamp-button |
+| Recoil Toggle | npm install @brajesh31-dev/ink-recoil-toggle |
+| Fold Check | npm install @brajesh31-dev/ink-fold-check |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
