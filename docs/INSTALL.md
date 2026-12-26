@@ -66,6 +66,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Disclosure Triangle | npm install @brajesh31-dev/ink-disclosure-triangle |
 | Motion Tabs | npm install @brajesh31-dev/ink-motion-tabs |
 
+| Breadcrumb Jump | npm install @brajesh31-dev/ink-breadcrumb-jump |
+| Pagination Flip | npm install @brajesh31-dev/ink-pagination-flip |
+| Mobile Menu | npm install @brajesh31-dev/ink-mobile-menu |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
