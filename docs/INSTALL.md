@@ -46,6 +46,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Impact Stepper | npm install @brajesh31-dev/ink-impact-stepper |
 | Twin Handle Range | npm install @brajesh31-dev/ink-twin-handle-range |
 
+| Volume Range | npm install @brajesh31-dev/ink-volume-range |
+| Zoom Range | npm install @brajesh31-dev/ink-zoom-range |
+| Percent Dial | npm install @brajesh31-dev/ink-percent-dial |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
