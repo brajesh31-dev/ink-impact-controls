@@ -57,7 +57,10 @@
     "./ink-motion-tabs": "./controls/ink-motion-tabs.js",
     "./ink-breadcrumb-jump": "./controls/ink-breadcrumb-jump.js",
     "./ink-pagination-flip": "./controls/ink-pagination-flip.js",
-    "./ink-mobile-menu": "./controls/ink-mobile-menu.js"
+    "./ink-mobile-menu": "./controls/ink-mobile-menu.js",
+    "./ink-search-reveal": "./controls/ink-search-reveal.js",
+    "./ink-drawer-trigger": "./controls/ink-drawer-trigger.js",
+    "./ink-modal-confirm": "./controls/ink-modal-confirm.js"
   },
   "files": [
     "controls",
