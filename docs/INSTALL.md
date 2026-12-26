@@ -70,6 +70,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Pagination Flip | npm install @brajesh31-dev/ink-pagination-flip |
 | Mobile Menu | npm install @brajesh31-dev/ink-mobile-menu |
 
+| Search Reveal | npm install @brajesh31-dev/ink-search-reveal |
+| Drawer Trigger | npm install @brajesh31-dev/ink-drawer-trigger |
+| Modal Confirm | npm install @brajesh31-dev/ink-modal-confirm |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
