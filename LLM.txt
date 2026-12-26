@@ -1,5 +1,9 @@
 # Ink Impact Controls
-Each file in controls/ is a self-contained custom element. Index: catalog.js.
-Runtime: no framework, imports, remote images or fonts. Package metadata may be generated for distribution.
-Examples: demo.html?control=ink-snap-toggle
-Docs: docs/INSTALL.md, docs/CHOREOGRAPHY.md, docs/ROADMAP.md.
+84 independent, dependency-free ES modules. Index: catalog.js.
+Source: controls/<slug>.js. The custom-element tag equals the slug.
+Runtime: inline styles and original code-native artwork only; no framework, imports, remote images or fonts.
+Each control exposes its actual local value; use native form name, reset and disabled behavior. Read the source for specific properties, limits and slots.
+Gallery: https://brajesh31-dev.github.io/ink-impact-controls/
+Demo: demo.html?control=ink-snap-toggle
+Docs: docs/INSTALL.md, docs/ARCHITECTURE.md, docs/CHOREOGRAPHY.md, docs/ACCESSIBILITY.md, docs/RELEASE.md.
+Distribution: individual release archives, umbrella, GitHub Packages; no npmjs publishing.
