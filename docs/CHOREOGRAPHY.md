@@ -34,4 +34,8 @@
 | Two-option Flip | Pressed button | lettering flips on physical hinge | reverse turn restores front |
 | Three-way Mode Switch | Native radio choices | SHH/KLIK/ZAP moves along track | follows exact mode |
 
+| Select All | Native parent and child checkboxes | SWEEP/MIX stamp follows count | clears genuine selections |
+| Indeterminate Checkbox | Three-state checkbox button | DASH becomes two check strokes | reverses to empty or partial |
+| Choice Wheel | Native radios | WHIP pivots on compass | tracks actual direction |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
