@@ -58,6 +58,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Horizontal Scrubber | npm install @brajesh31-dev/ink-horizontal-scrubber |
 | Color Hue Slider | npm install @brajesh31-dev/ink-color-hue-slider |
 
+| Discrete Step Range | npm install @brajesh31-dev/ink-discrete-step-range |
+| Two-value Balance | npm install @brajesh31-dev/ink-two-value-balance |
+| Sortable Chips | npm install @brajesh31-dev/ink-sortable-chips |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
