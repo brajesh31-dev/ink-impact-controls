@@ -164,5 +164,23 @@ export const ITEMS=[
     "tag": "ink-choice-wheel",
     "title": "Choice Wheel",
     "description": "WHIP! typography rotates around a compass dial to indicate the actual chosen direction."
+  },
+  {
+    "slug": "ink-choice-grid",
+    "tag": "ink-choice-grid",
+    "title": "Choice Grid",
+    "description": "THUK! lettering pops into selected anchor cell with actual native radio state."
+  },
+  {
+    "slug": "ink-impact-stepper",
+    "tag": "ink-impact-stepper",
+    "title": "Impact Stepper",
+    "description": "A typed numeric glyph slams upward or downward with each bounded activation."
+  },
+  {
+    "slug": "ink-twin-handle-range",
+    "tag": "ink-twin-handle-range",
+    "title": "Twin Handle Range",
+    "description": "ZIP and WHAM lettering tracks two constrained independent real sliders."
   }
 ];
