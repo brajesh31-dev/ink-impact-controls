@@ -27,7 +27,10 @@
     "./ink-radio": "./controls/ink-radio.js",
     "./ink-panel-segmented-selector": "./controls/ink-panel-segmented-selector.js",
     "./ink-dropdown-impact": "./controls/ink-dropdown-impact.js",
-    "./ink-option-chips": "./controls/ink-option-chips.js"
+    "./ink-option-chips": "./controls/ink-option-chips.js",
+    "./ink-multi-choice-tokens": "./controls/ink-multi-choice-tokens.js",
+    "./ink-focus-radio-group": "./controls/ink-focus-radio-group.js",
+    "./ink-rating-stars": "./controls/ink-rating-stars.js"
   },
   "files": [
     "controls",
