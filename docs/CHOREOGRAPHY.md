@@ -26,4 +26,8 @@
 | Dropdown Impact | Disclosure and choice buttons | FWIP tilts and strip unfolds | Escape closes and restores focus |
 | Option Chips | Native checkboxes | individual TK seals fall into chosen chips | unchecking retracts seal |
 
+| Multi-choice Tokens | Pressed buttons | SNAP marks and count ticks | deselection retracts each mark |
+| Focus Radio Group | Native vertical radio choices | ZOOM cursor travels between rows | follows keyboard or pointer |
+| Rating Stars | Native rating radios | KIRAN follows exact selected star | filling reverses with lower rating |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
