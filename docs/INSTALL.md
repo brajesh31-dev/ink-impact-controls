@@ -78,6 +78,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Popover Toggle | npm install @brajesh31-dev/ink-popover-toggle |
 | Step Progress | npm install @brajesh31-dev/ink-step-progress |
 
+| Carousel Controls | npm install @brajesh31-dev/ink-carousel-controls |
+| Back to Top | npm install @brajesh31-dev/ink-back-to-top |
+| Character Counter | npm install @brajesh31-dev/ink-character-counter |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
