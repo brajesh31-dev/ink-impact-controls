@@ -6,8 +6,8 @@ export class InkSplitConfirm extends HTMLElement{
  .split{width:210px;max-width:100%;height:70px;position:relative;isolation:isolate;border:3px solid #151515;box-shadow:3px 3px #151515;display:grid;grid-template-columns:1fr 1fr;background:#fff9e9;overflow:hidden}
  .split::before{content:'';position:absolute;inset:0;opacity:.18;background:radial-gradient(circle,#171719 1px,transparent 1.3px) 0 0/7px 7px;pointer-events:none}
  label{position:relative;z-index:2;display:grid;place-items:center;cursor:pointer;font:1000 25px/.9 Impact,'Arial Black',system-ui,sans-serif;letter-spacing:-.06em;color:#151515}
- input{width:100%;height:100%;position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
- label .word{transform:rotate(-8deg) skew(-5deg);transition:transform .24s,color .24s;text-shadow:1px 1px #fffbed}
+ input{width:100%;height:100%;position:absolute;inset:0;margin:0;opacity:0;cursor:pointer;z-index:3}
+ label .word{pointer-events:none;transform:rotate(-8deg) skew(-5deg);transition:transform .24s,color .24s;text-shadow:1px 1px #fffbed}
  label:has(input:checked) .word{color:#fff;text-shadow:2px 2px #171719;transform:rotate(-9deg) skew(-6deg) scale(1.17)}
  label:has(input:focus-visible){outline:3px solid #d72b26;outline-offset:-5px}
  .impact{position:absolute;inset:0;pointer-events:none;background:#d72b26;clip-path:polygon(0 0,45% 0,53% 100%,0 100%);opacity:0;transition:clip-path .32s,opacity .25s}
