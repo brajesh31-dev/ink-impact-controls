@@ -86,6 +86,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Password Reveal | npm install @brajesh31-dev/ink-password-reveal |
 | Validation Input | npm install @brajesh31-dev/ink-validation-input |
 
+| Search Filter | npm install @brajesh31-dev/ink-search-filter |
+| Tag Input | npm install @brajesh31-dev/ink-tag-input |
+| Copy Button | npm install @brajesh31-dev/ink-copy-button |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
