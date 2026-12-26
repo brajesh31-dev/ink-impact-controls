@@ -453,5 +453,23 @@ export const ITEMS=[
     "tag": "ink-toast-trigger",
     "title": "Toast Trigger",
     "description": "PING/POP opens a truthful local reminder that can be dismissed."
+  },
+  {
+    "slug": "ink-countdown",
+    "tag": "ink-countdown",
+    "title": "Countdown",
+    "description": "TIK TAK pulses with a real monotonic local countdown, with pause and reset."
+  },
+  {
+    "slug": "ink-stopwatch",
+    "tag": "ink-stopwatch",
+    "title": "Stopwatch",
+    "description": "DASH! pulses while a monotonic elapsed-time counter is genuinely running."
+  },
+  {
+    "slug": "ink-skeleton-preference",
+    "tag": "ink-skeleton-preference",
+    "title": "Skeleton Preference",
+    "description": "ON/OFF controls a real, explicitly labeled local shimmer preview."
   }
 ];
