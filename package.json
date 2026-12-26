@@ -69,7 +69,10 @@
     "./ink-character-counter": "./controls/ink-character-counter.js",
     "./ink-clearable-input": "./controls/ink-clearable-input.js",
     "./ink-password-reveal": "./controls/ink-password-reveal.js",
-    "./ink-validation-input": "./controls/ink-validation-input.js"
+    "./ink-validation-input": "./controls/ink-validation-input.js",
+    "./ink-search-filter": "./controls/ink-search-filter.js",
+    "./ink-tag-input": "./controls/ink-tag-input.js",
+    "./ink-copy-button": "./controls/ink-copy-button.js"
   },
   "files": [
     "controls",
