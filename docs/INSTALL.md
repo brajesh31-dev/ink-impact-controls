@@ -1,0 +1,15 @@
+# Installation
+
+Each control is one self-contained ES module. Copy its `.js` file and use a module script; no CSS, external fonts, assets or third-party runtime libraries are required. The gallery exposes a direct download for each module.
+
+Once a verified release is published to GitHub Packages, the individual commands are:
+
+| Component | GitHub Packages command |
+|---|---|
+| Snap Toggle | npm install @brajesh31-dev/ink-snap-toggle |
+| Impact Check | npm install @brajesh31-dev/ink-impact-check |
+| Slash Range | npm install @brajesh31-dev/ink-slash-range |
+
+Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
+
+GitHub Packages access may require authentication. No npmjs staging or publication is performed.
