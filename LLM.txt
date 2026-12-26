@@ -1,0 +1,5 @@
+# Ink Impact Controls
+Each file in controls/ is a self-contained custom element. Index: catalog.js.
+Runtime: no framework, imports, remote images or fonts. Package metadata may be generated for distribution.
+Examples: demo.html?control=ink-snap-toggle
+Docs: docs/INSTALL.md, docs/CHOREOGRAPHY.md, docs/ROADMAP.md.
