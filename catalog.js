@@ -399,5 +399,23 @@ export const ITEMS=[
     "tag": "ink-pin-code-entry",
     "title": "PIN Code Entry",
     "description": "TIK stamps each filled digit cell from a real numeric input; no verification or network."
+  },
+  {
+    "slug": "ink-editable-label",
+    "tag": "ink-editable-label",
+    "title": "Editable Label",
+    "description": "EDIT/CHK stamps a committed label only on Save; Cancel discards the draft."
+  },
+  {
+    "slug": "ink-inline-number-edit",
+    "tag": "ink-inline-number-edit",
+    "title": "Inline Number Edit",
+    "description": "STAMP/CHK commits a typed quantity and clamps only when saved."
+  },
+  {
+    "slug": "ink-date-choice",
+    "tag": "ink-date-choice",
+    "title": "Date Choice",
+    "description": "FLIP! turns the visible calendar day as the real ISO date changes."
   }
 ];
