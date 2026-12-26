@@ -110,6 +110,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Stopwatch | npm install @brajesh31-dev/ink-stopwatch |
 | Skeleton Preference | npm install @brajesh31-dev/ink-skeleton-preference |
 
+| Tabular Sort | npm install @brajesh31-dev/ink-tabular-sort |
+| Filter Reset | npm install @brajesh31-dev/ink-filter-reset |
+| List Selection | npm install @brajesh31-dev/ink-list-selection |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
