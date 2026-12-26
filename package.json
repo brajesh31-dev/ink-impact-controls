@@ -15,7 +15,10 @@
     "./ink-slash-range": "./controls/ink-slash-range.js",
     "./ink-stamp-button": "./controls/ink-stamp-button.js",
     "./ink-recoil-toggle": "./controls/ink-recoil-toggle.js",
-    "./ink-fold-check": "./controls/ink-fold-check.js"
+    "./ink-fold-check": "./controls/ink-fold-check.js",
+    "./ink-split-confirm": "./controls/ink-split-confirm.js",
+    "./ink-press-hold": "./controls/ink-press-hold.js",
+    "./ink-double-tap-action": "./controls/ink-double-tap-action.js"
   },
   "files": [
     "controls",
