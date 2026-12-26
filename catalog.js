@@ -200,5 +200,23 @@ export const ITEMS=[
     "tag": "ink-percent-dial",
     "title": "Percent Dial",
     "description": "KLIK! lettering follows a real intensity value along a rotary gauge."
+  },
+  {
+    "slug": "ink-drag-split-compare",
+    "tag": "ink-drag-split-compare",
+    "title": "Drag Split Compare",
+    "description": "SWISH! is the draggable split between two original inline mountain illustrations."
+  },
+  {
+    "slug": "ink-bounded-counter",
+    "tag": "ink-bounded-counter",
+    "title": "Bounded Counter",
+    "description": "Each TA! slot stands up on a real reservation and drops on release."
+  },
+  {
+    "slug": "ink-quantity-stepper",
+    "tag": "ink-quantity-stepper",
+    "title": "Quantity Stepper",
+    "description": "Numbered TIK tickets slide onto the actual copies stack and retract on removal."
   }
 ];
