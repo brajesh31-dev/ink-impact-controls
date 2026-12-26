@@ -30,7 +30,10 @@
     "./ink-option-chips": "./controls/ink-option-chips.js",
     "./ink-multi-choice-tokens": "./controls/ink-multi-choice-tokens.js",
     "./ink-focus-radio-group": "./controls/ink-focus-radio-group.js",
-    "./ink-rating-stars": "./controls/ink-rating-stars.js"
+    "./ink-rating-stars": "./controls/ink-rating-stars.js",
+    "./ink-color-swatch": "./controls/ink-color-swatch.js",
+    "./ink-two-option-flip": "./controls/ink-two-option-flip.js",
+    "./ink-three-way-mode-switch": "./controls/ink-three-way-mode-switch.js"
   },
   "files": [
     "controls",
