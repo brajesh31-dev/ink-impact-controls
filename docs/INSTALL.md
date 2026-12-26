@@ -102,6 +102,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Dismiss Notice | npm install @brajesh31-dev/ink-dismiss-notice |
 | Progress Bar | npm install @brajesh31-dev/ink-progress-bar |
 
+| Circular Progress | npm install @brajesh31-dev/ink-circular-progress |
+| Status Badge | npm install @brajesh31-dev/ink-status-badge |
+| Toast Trigger | npm install @brajesh31-dev/ink-toast-trigger |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
