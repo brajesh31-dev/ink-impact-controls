@@ -33,7 +33,10 @@
     "./ink-rating-stars": "./controls/ink-rating-stars.js",
     "./ink-color-swatch": "./controls/ink-color-swatch.js",
     "./ink-two-option-flip": "./controls/ink-two-option-flip.js",
-    "./ink-three-way-mode-switch": "./controls/ink-three-way-mode-switch.js"
+    "./ink-three-way-mode-switch": "./controls/ink-three-way-mode-switch.js",
+    "./ink-select-all": "./controls/ink-select-all.js",
+    "./ink-indeterminate-checkbox": "./controls/ink-indeterminate-checkbox.js",
+    "./ink-choice-wheel": "./controls/ink-choice-wheel.js"
   },
   "files": [
     "controls",
