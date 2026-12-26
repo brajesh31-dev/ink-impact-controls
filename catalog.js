@@ -40,7 +40,8 @@ export const ITEMS=[
     "slug": "ink-split-confirm",
     "tag": "ink-split-confirm",
     "title": "Split Confirm",
-    "description": "YES! and NO! become competing angled comic panels as one native radio is selected."
+    "description": "YES! and NO! become competing angled comic panels as one native radio is selected.",
+    "version": 2
   },
   {
     "slug": "ink-press-hold",
@@ -71,5 +72,24 @@ export const ITEMS=[
     "tag": "ink-visibility-toggle",
     "title": "Visibility Toggle",
     "description": "The moving SHUT/FWIP! panel reveals or hides real content, following a true expanded state."
+  },
+  {
+    "slug": "ink-lock-toggle",
+    "tag": "ink-lock-toggle",
+    "title": "Lock Toggle",
+    "description": "CLACK! lands as the shackle closes on a native local lock-preference switch."
+  },
+  {
+    "slug": "ink-undo-action",
+    "tag": "ink-undo-action",
+    "title": "Undo Action",
+    "description": "The reversal arrow and UNDO/REDO lettering exchange direction as a real local state is restored."
+  },
+  {
+    "slug": "ink-radio",
+    "tag": "ink-radio",
+    "title": "Ink Radio",
+    "description": "A CHK! stamp travels underneath the chosen option in a true keyboard-operable radio group.",
+    "version": 2
   }
 ];
