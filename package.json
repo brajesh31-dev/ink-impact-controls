@@ -66,7 +66,10 @@
     "./ink-step-progress": "./controls/ink-step-progress.js",
     "./ink-carousel-controls": "./controls/ink-carousel-controls.js",
     "./ink-back-to-top": "./controls/ink-back-to-top.js",
-    "./ink-character-counter": "./controls/ink-character-counter.js"
+    "./ink-character-counter": "./controls/ink-character-counter.js",
+    "./ink-clearable-input": "./controls/ink-clearable-input.js",
+    "./ink-password-reveal": "./controls/ink-password-reveal.js",
+    "./ink-validation-input": "./controls/ink-validation-input.js"
   },
   "files": [
     "controls",
