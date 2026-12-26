@@ -51,7 +51,10 @@
     "./ink-color-hue-slider": "./controls/ink-color-hue-slider.js",
     "./ink-discrete-step-range": "./controls/ink-discrete-step-range.js",
     "./ink-two-value-balance": "./controls/ink-two-value-balance.js",
-    "./ink-sortable-chips": "./controls/ink-sortable-chips.js"
+    "./ink-sortable-chips": "./controls/ink-sortable-chips.js",
+    "./ink-accordion-slash": "./controls/ink-accordion-slash.js",
+    "./ink-disclosure-triangle": "./controls/ink-disclosure-triangle.js",
+    "./ink-motion-tabs": "./controls/ink-motion-tabs.js"
   },
   "files": [
     "controls",
