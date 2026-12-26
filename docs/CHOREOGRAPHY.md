@@ -38,4 +38,8 @@
 | Indeterminate Checkbox | Three-state checkbox button | DASH becomes two check strokes | reverses to empty or partial |
 | Choice Wheel | Native radios | WHIP pivots on compass | tracks actual direction |
 
+| Choice Grid | Native radio cells | THUK pops through selected panel | tracks chosen anchor |
+| Impact Stepper | Bounded native buttons | numeral slams into window | reversing direction reverses motion |
+| Twin Handle Range | Constrained sliders | ZIP and WHAM travel each real handle | preserves non-overlap |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
