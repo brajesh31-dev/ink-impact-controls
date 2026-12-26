@@ -254,5 +254,23 @@ export const ITEMS=[
     "tag": "ink-sortable-chips",
     "title": "Sortable Chips",
     "description": "SHUF! chips move by pointer dragging or accessible up/down controls, preserving order."
+  },
+  {
+    "slug": "ink-accordion-slash",
+    "tag": "ink-accordion-slash",
+    "title": "Accordion Slash",
+    "description": "SLASH/FOLD changes actual disclosure state with an animated ink crease."
+  },
+  {
+    "slug": "ink-disclosure-triangle",
+    "tag": "ink-disclosure-triangle",
+    "title": "Disclosure Triangle",
+    "description": "The PEEK lettering is a physical rotating disclosure triangle for real content."
+  },
+  {
+    "slug": "ink-motion-tabs",
+    "tag": "ink-motion-tabs",
+    "title": "Motion Tabs",
+    "description": "A SWISH stroke travels below accessible tabs, with independent slot content."
   }
 ];
