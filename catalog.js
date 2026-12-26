@@ -308,5 +308,23 @@ export const ITEMS=[
     "tag": "ink-modal-confirm",
     "title": "Modal Confirm",
     "description": "WAIT/BAM marks a real native modal and an explicit local confirmation."
+  },
+  {
+    "slug": "ink-tooltip-pop",
+    "tag": "ink-tooltip-pop",
+    "title": "Tooltip Pop",
+    "description": "POP! enters with real hover or focus, and Escape dismisses the hint."
+  },
+  {
+    "slug": "ink-popover-toggle",
+    "tag": "ink-popover-toggle",
+    "title": "Popover Toggle",
+    "description": "POF! pivots as the actual contextual controls open; Escape and outside press close."
+  },
+  {
+    "slug": "ink-step-progress",
+    "tag": "ink-step-progress",
+    "title": "Step Progress",
+    "description": "GO! points at the exact current step and reverses as the user moves back."
   }
 ];
