@@ -471,5 +471,23 @@ export const ITEMS=[
     "tag": "ink-skeleton-preference",
     "title": "Skeleton Preference",
     "description": "ON/OFF controls a real, explicitly labeled local shimmer preview."
+  },
+  {
+    "slug": "ink-tabular-sort",
+    "tag": "ink-tabular-sort",
+    "title": "Tabular Sort",
+    "description": "ZIP! reverses a real stable sort of the compact table\u2019s numeric column."
+  },
+  {
+    "slug": "ink-filter-reset",
+    "tag": "ink-filter-reset",
+    "title": "Filter Reset",
+    "description": "SWEEP! actually clears the selected filters and returns their form values."
+  },
+  {
+    "slug": "ink-list-selection",
+    "tag": "ink-list-selection",
+    "title": "List Selection",
+    "description": "CHK stamps genuine selected items into the compact selection tray."
   }
 ];
