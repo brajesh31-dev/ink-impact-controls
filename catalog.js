@@ -417,5 +417,23 @@ export const ITEMS=[
     "tag": "ink-date-choice",
     "title": "Date Choice",
     "description": "FLIP! turns the visible calendar day as the real ISO date changes."
+  },
+  {
+    "slug": "ink-time-choice",
+    "tag": "ink-time-choice",
+    "title": "Time Choice",
+    "description": "TIK TAK follows the native time value with real hour and minute hand positions."
+  },
+  {
+    "slug": "ink-dismiss-notice",
+    "tag": "ink-dismiss-notice",
+    "title": "Dismiss Notice",
+    "description": "PING is replaced by REWIND only on actual dismissal; Undo restores the notice."
+  },
+  {
+    "slug": "ink-progress-bar",
+    "tag": "ink-progress-bar",
+    "title": "Progress Bar",
+    "description": "ZOOM/DONE moves with real progress and accessible numeric status."
   }
 ];
