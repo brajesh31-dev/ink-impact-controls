@@ -21,7 +21,10 @@
     "./ink-double-tap-action": "./controls/ink-double-tap-action.js",
     "./ink-favorite-star": "./controls/ink-favorite-star.js",
     "./ink-sound-preference": "./controls/ink-sound-preference.js",
-    "./ink-visibility-toggle": "./controls/ink-visibility-toggle.js"
+    "./ink-visibility-toggle": "./controls/ink-visibility-toggle.js",
+    "./ink-lock-toggle": "./controls/ink-lock-toggle.js",
+    "./ink-undo-action": "./controls/ink-undo-action.js",
+    "./ink-radio": "./controls/ink-radio.js"
   },
   "files": [
     "controls",
