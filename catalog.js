@@ -218,5 +218,23 @@ export const ITEMS=[
     "tag": "ink-quantity-stepper",
     "title": "Quantity Stepper",
     "description": "Numbered TIK tickets slide onto the actual copies stack and retract on removal."
+  },
+  {
+    "slug": "ink-time-range",
+    "tag": "ink-time-range",
+    "title": "Time Range",
+    "description": "TIK and TAK follow real start and end times while preserving a fifteen-minute gap."
+  },
+  {
+    "slug": "ink-horizontal-scrubber",
+    "tag": "ink-horizontal-scrubber",
+    "title": "Horizontal Scrubber",
+    "description": "The SKRR! playhead follows a real 0\u201348 frame scrubber over drawn film frames."
+  },
+  {
+    "slug": "ink-color-hue-slider",
+    "tag": "ink-color-hue-slider",
+    "title": "Color Hue Slider",
+    "description": "CHROMA! ink color and the angled marker precisely track the accent hue."
   }
 ];
