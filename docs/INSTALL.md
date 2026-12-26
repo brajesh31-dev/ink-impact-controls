@@ -26,6 +26,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Undo Action | npm install @brajesh31-dev/ink-undo-action |
 | Ink Radio | npm install @brajesh31-dev/ink-radio |
 
+| Panel Segmented Selector | npm install @brajesh31-dev/ink-panel-segmented-selector |
+| Dropdown Impact | npm install @brajesh31-dev/ink-dropdown-impact |
+| Option Chips | npm install @brajesh31-dev/ink-option-chips |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
