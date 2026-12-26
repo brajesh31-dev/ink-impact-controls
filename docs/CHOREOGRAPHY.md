@@ -50,4 +50,8 @@
 | Bounded Counter | Native buttons | TA slots stand upright | releases each slot |
 | Quantity Stepper | Native buttons | numbered TIK ticket stack | removes top copy |
 
+| Time Range | Native time inputs | TIK/TAK mark endpoint times | minimum gap preserved |
+| Horizontal Scrubber | Native range | SKRR playhead slides through frames | reverses with value |
+| Color Hue Slider | Native range | CHROMA changes hue | exact numeric choice |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
