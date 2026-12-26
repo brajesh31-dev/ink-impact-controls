@@ -87,7 +87,10 @@
     "./ink-toast-trigger": "./controls/ink-toast-trigger.js",
     "./ink-countdown": "./controls/ink-countdown.js",
     "./ink-stopwatch": "./controls/ink-stopwatch.js",
-    "./ink-skeleton-preference": "./controls/ink-skeleton-preference.js"
+    "./ink-skeleton-preference": "./controls/ink-skeleton-preference.js",
+    "./ink-tabular-sort": "./controls/ink-tabular-sort.js",
+    "./ink-filter-reset": "./controls/ink-filter-reset.js",
+    "./ink-list-selection": "./controls/ink-list-selection.js"
   },
   "files": [
     "controls",
