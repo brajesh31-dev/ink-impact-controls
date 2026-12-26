@@ -82,6 +82,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Back to Top | npm install @brajesh31-dev/ink-back-to-top |
 | Character Counter | npm install @brajesh31-dev/ink-character-counter |
 
+| Clearable Input | npm install @brajesh31-dev/ink-clearable-input |
+| Password Reveal | npm install @brajesh31-dev/ink-password-reveal |
+| Validation Input | npm install @brajesh31-dev/ink-validation-input |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
