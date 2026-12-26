@@ -94,6 +94,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Textarea Expand | npm install @brajesh31-dev/ink-textarea-expand |
 | PIN Code Entry | npm install @brajesh31-dev/ink-pin-code-entry |
 
+| Editable Label | npm install @brajesh31-dev/ink-editable-label |
+| Inline Number Edit | npm install @brajesh31-dev/ink-inline-number-edit |
+| Date Choice | npm install @brajesh31-dev/ink-date-choice |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
