@@ -74,4 +74,8 @@
 | Popover Toggle | Native disclosure | POF tilts as content opens | outside press and Escape close |
 | Step Progress | Bounded previous/next buttons | GO arrow tracks current step | Back reverses |
 
+| Carousel Controls | Previous/next buttons | SWISH strip travels | reverse returns to frame |
+| Back to Top | Native scroll action | ZIP arrow rises | respects reduced motion |
+| Character Counter | Native textarea | TAP/STOP cue follows true length | clearing shrinks fill |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
