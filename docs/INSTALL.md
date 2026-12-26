@@ -14,6 +14,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Recoil Toggle | npm install @brajesh31-dev/ink-recoil-toggle |
 | Fold Check | npm install @brajesh31-dev/ink-fold-check |
 
+| Split Confirm | npm install @brajesh31-dev/ink-split-confirm |
+| Press Hold | npm install @brajesh31-dev/ink-press-hold |
+| Double Tap Action | npm install @brajesh31-dev/ink-double-tap-action |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
