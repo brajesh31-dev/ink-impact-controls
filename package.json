@@ -48,7 +48,10 @@
     "./ink-quantity-stepper": "./controls/ink-quantity-stepper.js",
     "./ink-time-range": "./controls/ink-time-range.js",
     "./ink-horizontal-scrubber": "./controls/ink-horizontal-scrubber.js",
-    "./ink-color-hue-slider": "./controls/ink-color-hue-slider.js"
+    "./ink-color-hue-slider": "./controls/ink-color-hue-slider.js",
+    "./ink-discrete-step-range": "./controls/ink-discrete-step-range.js",
+    "./ink-two-value-balance": "./controls/ink-two-value-balance.js",
+    "./ink-sortable-chips": "./controls/ink-sortable-chips.js"
   },
   "files": [
     "controls",
