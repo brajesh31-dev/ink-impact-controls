@@ -38,6 +38,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Two-option Flip | npm install @brajesh31-dev/ink-two-option-flip |
 | Three-way Mode Switch | npm install @brajesh31-dev/ink-three-way-mode-switch |
 
+| Select All | npm install @brajesh31-dev/ink-select-all |
+| Indeterminate Checkbox | npm install @brajesh31-dev/ink-indeterminate-checkbox |
+| Choice Wheel | npm install @brajesh31-dev/ink-choice-wheel |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
