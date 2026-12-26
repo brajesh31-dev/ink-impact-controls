@@ -36,7 +36,10 @@
     "./ink-three-way-mode-switch": "./controls/ink-three-way-mode-switch.js",
     "./ink-select-all": "./controls/ink-select-all.js",
     "./ink-indeterminate-checkbox": "./controls/ink-indeterminate-checkbox.js",
-    "./ink-choice-wheel": "./controls/ink-choice-wheel.js"
+    "./ink-choice-wheel": "./controls/ink-choice-wheel.js",
+    "./ink-choice-grid": "./controls/ink-choice-grid.js",
+    "./ink-impact-stepper": "./controls/ink-impact-stepper.js",
+    "./ink-twin-handle-range": "./controls/ink-twin-handle-range.js"
   },
   "files": [
     "controls",
