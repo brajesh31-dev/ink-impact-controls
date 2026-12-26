@@ -70,4 +70,8 @@
 | Drawer Trigger | Native disclosure | YANK handle slides | closes with Escape or button |
 | Modal Confirm | Native dialog | BAM frame enters on opening | Cancel/Escape leave state untouched |
 
+| Tooltip Pop | Hover/focus button | POP caption enters | Escape hides hint |
+| Popover Toggle | Native disclosure | POF tilts as content opens | outside press and Escape close |
+| Step Progress | Bounded previous/next buttons | GO arrow tracks current step | Back reverses |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
