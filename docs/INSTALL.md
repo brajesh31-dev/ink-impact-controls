@@ -54,6 +54,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Bounded Counter | npm install @brajesh31-dev/ink-bounded-counter |
 | Quantity Stepper | npm install @brajesh31-dev/ink-quantity-stepper |
 
+| Time Range | npm install @brajesh31-dev/ink-time-range |
+| Horizontal Scrubber | npm install @brajesh31-dev/ink-horizontal-scrubber |
+| Color Hue Slider | npm install @brajesh31-dev/ink-color-hue-slider |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
