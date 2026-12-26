@@ -182,5 +182,23 @@ export const ITEMS=[
     "tag": "ink-twin-handle-range",
     "title": "Twin Handle Range",
     "description": "ZIP and WHAM lettering tracks two constrained independent real sliders."
+  },
+  {
+    "slug": "ink-volume-range",
+    "tag": "ink-volume-range",
+    "title": "Volume Range",
+    "description": "The sound-effect meter grows as its actual visual level changes; no audio playback."
+  },
+  {
+    "slug": "ink-zoom-range",
+    "tag": "ink-zoom-range",
+    "title": "Zoom Range",
+    "description": "ZOOM! typography scales inside a fixed frame with the actual 50\u2013200% value."
+  },
+  {
+    "slug": "ink-percent-dial",
+    "tag": "ink-percent-dial",
+    "title": "Percent Dial",
+    "description": "KLIK! lettering follows a real intensity value along a rotary gauge."
   }
 ];
