@@ -1,0 +1,20 @@
+/** Dropdown Impact — Brajesh Kumar, MIT. */
+export class InkDropdownImpact extends HTMLElement {
+ static formAssociated=true;static observedAttributes=['disabled'];#form;#v='recent';#open=false;#disabled=false;
+ constructor(){super();this.#form=this.attachInternals();const s=this.attachShadow({mode:'open'});s.innerHTML=`<style>
+ :host{display:inline-block;width:min(238px,100%);font:14px system-ui,sans-serif;color:#181717}*{box-sizing:border-box}button{font:inherit;color:inherit;cursor:pointer}
+ .wrap{position:relative}button.trigger{width:100%;display:flex;justify-content:space-between;align-items:center;gap:6px;padding:12px 14px;border:2px solid #181717;background:#fff8e7;box-shadow:4px 4px #181717;font-weight:850}
+ .fold{display:inline-block;transform-origin:50% 50%;transition:transform .25s cubic-bezier(.2,1,.3,1);font:900 17px/.9 Impact,system-ui,sans-serif;color:#b32d26;letter-spacing:-.05em}
+ [aria-expanded=true] .fold{transform:rotate(-12deg) scale(1.17)}
+ .options{margin-top:8px;border:2px solid #181717;background:#fff8e7;box-shadow:4px 4px #181717;transform-origin:top;animation:unfold .25s cubic-bezier(.2,1,.3,1)}.options[hidden]{display:none}
+ @keyframes unfold{from{clip-path:polygon(0 0,100% 0,95% 0,4% 0);transform:scaleY(.1)}to{clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transform:scaleY(1)}}
+ .options button{width:100%;display:flex;justify-content:space-between;align-items:center;border:0;border-bottom:1px solid #18171760;background:none;padding:10px;text-align:left}.options button:last-child{border:0}.options button[aria-pressed=true]{background:#181717;color:#fff8e7}.options button[aria-pressed=true]::after{content:'CHK!';color:#ffc355;font:900 13px Impact,system-ui,sans-serif}
+ button:focus-visible{outline:3px solid #d43c2d;outline-offset:2px}button:disabled{opacity:.5;cursor:default}@media(prefers-reduced-motion:reduce){.fold{transition:none}.options{animation:none}}
+ </style><div class="wrap"><button class="trigger" type="button" aria-expanded="false" aria-controls="options"><span class="current">Recent</span><span class="fold" aria-hidden="true">FWIP! ▾</span></button><div class="options" id="options" role="group" aria-label="Sort by" hidden>${['recent','popular','name'].map(v=>`<button type="button" data-value="${v}" aria-pressed="false">${v[0].toUpperCase()+v.slice(1)}</button>`).join('')}</div></div>`;
+ s.querySelector('.trigger').onclick=()=>this.#toggle(!this.#open);for(const b of s.querySelectorAll('[data-value]'))b.onclick=()=>{this.value=b.dataset.value;this.#toggle(false,true);this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))};
+ s.addEventListener('keydown',e=>{if(e.key==='Escape'&&this.#open){e.preventDefault();this.#toggle(false,true)}});s.addEventListener('focusout',()=>queueMicrotask(()=>{if(!s.activeElement)this.#toggle(false)}))}
+ connectedCallback(){this.#paint()}attributeChangedCallback(){if(this.shadowRoot)this.#paint(this.hasAttribute('disabled')||this.matches(':disabled'))}get value(){return this.#v}set value(v){if(['recent','popular','name'].includes(v)){this.#v=v;this.#paint()}}formDisabledCallback(d){this.#paint(d)}formResetCallback(){this.value='recent';this.#toggle(false)}formStateRestoreCallback(v){this.value=v;this.#toggle(false)}
+ #toggle(open,focus=false){this.#open=open&&!this.#disabled;let s=this.shadowRoot;s.querySelector('.trigger').setAttribute('aria-expanded',String(this.#open));s.querySelector('.options').hidden=!this.#open;s.querySelector('.fold').textContent=this.#open?'FWIP! ▴':'FWIP! ▾';if(focus)s.querySelector('.trigger').focus()}
+ #paint(d=this.#disabled||this.hasAttribute('disabled')||this.matches(':disabled')){this.#disabled=d;let s=this.shadowRoot;s.querySelector('.current').textContent=this.value[0].toUpperCase()+this.value.slice(1);for(const b of s.querySelectorAll('button')){b.disabled=d;if(b.dataset.value)b.setAttribute('aria-pressed',String(b.dataset.value===this.value))}if(d)this.#toggle(false);this.#form.setFormValue(this.value)}
+}
+if(!customElements.get('ink-dropdown-impact'))customElements.define('ink-dropdown-impact',InkDropdownImpact);
