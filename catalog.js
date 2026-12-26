@@ -17,5 +17,23 @@ export const ITEMS=[
     "tag": "ink-slash-range",
     "title": "Slash Range",
     "description": "A native range input with its moving ZIP! lettering tracking the exact value and direction."
+  },
+  {
+    "slug": "ink-stamp-button",
+    "tag": "ink-stamp-button",
+    "title": "Ink Stamp Button",
+    "description": "BAM! is the real moving stamp head, with a native button and exact activation count."
+  },
+  {
+    "slug": "ink-recoil-toggle",
+    "tag": "ink-recoil-toggle",
+    "title": "Recoil Toggle",
+    "description": "An actual pressed-state button whose POW lettering recoils and settles into the selected state."
+  },
+  {
+    "slug": "ink-fold-check",
+    "tag": "ink-fold-check",
+    "title": "Fold Check",
+    "description": "A native checkbox that folds its paper lettering back to reveal a real selected check."
   }
 ];
