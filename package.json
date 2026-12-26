@@ -72,7 +72,10 @@
     "./ink-validation-input": "./controls/ink-validation-input.js",
     "./ink-search-filter": "./controls/ink-search-filter.js",
     "./ink-tag-input": "./controls/ink-tag-input.js",
-    "./ink-copy-button": "./controls/ink-copy-button.js"
+    "./ink-copy-button": "./controls/ink-copy-button.js",
+    "./ink-file-input": "./controls/ink-file-input.js",
+    "./ink-textarea-expand": "./controls/ink-textarea-expand.js",
+    "./ink-pin-code-entry": "./controls/ink-pin-code-entry.js"
   },
   "files": [
     "controls",
