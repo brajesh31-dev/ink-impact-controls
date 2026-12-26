@@ -90,4 +90,8 @@
 | Textarea Expand | Native textarea and toggle button | STRETCH/FOLD changes editor height | text retained |
 | PIN Code Entry | Native numeric text input | TIK appears on filled cells | removing digits retracts marks |
 
+| Editable Label | Native edit, save, cancel controls | CHK stamp on commit | Cancel restores saved label |
+| Inline Number Edit | Native numeric input with commit | STAMP/CHK marks committed value | Escape discards draft |
+| Date Choice | Native date input | FLIP turns real day | clearing removes day |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
