@@ -82,4 +82,8 @@
 | Password Reveal | Native password input | PEEK/SHUT flips with visibility | preserves underlying value |
 | Validation Input | Native email input | WAIT/CHK/NOPE stamp follows validity | updates on real edits |
 
+| Search Filter | Native search input | SCAN/NONE matches actual results | clear restores full list |
+| Tag Input | Native text and add/remove buttons | TIK stamp enters per actual tag | remove updates serialized set |
+| Copy Button | Native button and Clipboard API | COPIED or NOPE reports actual result | no false success |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
