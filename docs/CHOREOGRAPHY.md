@@ -86,4 +86,8 @@
 | Tag Input | Native text and add/remove buttons | TIK stamp enters per actual tag | remove updates serialized set |
 | Copy Button | Native button and Clipboard API | COPIED or NOPE reports actual result | no false success |
 
+| File Input | Native local file picker | DROP ticket enters with filename | remove clears selection |
+| Textarea Expand | Native textarea and toggle button | STRETCH/FOLD changes editor height | text retained |
+| PIN Code Entry | Native numeric text input | TIK appears on filled cells | removing digits retracts marks |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
