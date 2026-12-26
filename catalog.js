@@ -362,5 +362,23 @@ export const ITEMS=[
     "tag": "ink-validation-input",
     "title": "Validation Input",
     "description": "WAIT/CHK/NOPE stamps reflect the browser\u2019s actual email-format validity."
+  },
+  {
+    "slug": "ink-search-filter",
+    "tag": "ink-search-filter",
+    "title": "Search Filter",
+    "description": "SCAN! marks a genuine, case-insensitive filter over the visible supply list."
+  },
+  {
+    "slug": "ink-tag-input",
+    "tag": "ink-tag-input",
+    "title": "Tag Input",
+    "description": "TIK! stamps each real distinct tag into the list, with removal and form serialization."
+  },
+  {
+    "slug": "ink-copy-button",
+    "tag": "ink-copy-button",
+    "title": "Copy Button",
+    "description": "CLIK/COPIED/NOPE reflects the actual local clipboard result without fake success."
   }
 ];
