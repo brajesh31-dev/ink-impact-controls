@@ -90,7 +90,10 @@
     "./ink-skeleton-preference": "./controls/ink-skeleton-preference.js",
     "./ink-tabular-sort": "./controls/ink-tabular-sort.js",
     "./ink-filter-reset": "./controls/ink-filter-reset.js",
-    "./ink-list-selection": "./controls/ink-list-selection.js"
+    "./ink-list-selection": "./controls/ink-list-selection.js",
+    "./ink-keyboard-shortcut-recorder": "./controls/ink-keyboard-shortcut-recorder.js",
+    "./ink-export-action": "./controls/ink-export-action.js",
+    "./ink-final-action-review": "./controls/ink-final-action-review.js"
   },
   "files": [
     "controls",
@@ -101,7 +104,10 @@
     "gallery.css",
     "gallery.js",
     "catalog.js",
-    "demo.html"
+    "demo.html",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "LLM.txt"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
