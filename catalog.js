@@ -344,5 +344,23 @@ export const ITEMS=[
     "tag": "ink-character-counter",
     "title": "Character Counter",
     "description": "TAP/HUSH/STOP lettering and the ink fill follow the actual note length."
+  },
+  {
+    "slug": "ink-clearable-input",
+    "tag": "ink-clearable-input",
+    "title": "Clearable Input",
+    "description": "ERASE! ink slash crosses a real text field when its current value is cleared."
+  },
+  {
+    "slug": "ink-password-reveal",
+    "tag": "ink-password-reveal",
+    "title": "Password Reveal",
+    "description": "PEEK/SHUT flips the actual password input type without storing or transmitting text."
+  },
+  {
+    "slug": "ink-validation-input",
+    "tag": "ink-validation-input",
+    "title": "Validation Input",
+    "description": "WAIT/CHK/NOPE stamps reflect the browser\u2019s actual email-format validity."
   }
 ];
