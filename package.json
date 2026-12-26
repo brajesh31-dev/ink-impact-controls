@@ -84,7 +84,10 @@
     "./ink-progress-bar": "./controls/ink-progress-bar.js",
     "./ink-circular-progress": "./controls/ink-circular-progress.js",
     "./ink-status-badge": "./controls/ink-status-badge.js",
-    "./ink-toast-trigger": "./controls/ink-toast-trigger.js"
+    "./ink-toast-trigger": "./controls/ink-toast-trigger.js",
+    "./ink-countdown": "./controls/ink-countdown.js",
+    "./ink-stopwatch": "./controls/ink-stopwatch.js",
+    "./ink-skeleton-preference": "./controls/ink-skeleton-preference.js"
   },
   "files": [
     "controls",
