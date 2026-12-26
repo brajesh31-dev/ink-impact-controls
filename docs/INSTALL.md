@@ -22,6 +22,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Sound Preference | npm install @brajesh31-dev/ink-sound-preference |
 | Visibility Toggle | npm install @brajesh31-dev/ink-visibility-toggle |
 
+| Lock Toggle | npm install @brajesh31-dev/ink-lock-toggle |
+| Undo Action | npm install @brajesh31-dev/ink-undo-action |
+| Ink Radio | npm install @brajesh31-dev/ink-radio |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
