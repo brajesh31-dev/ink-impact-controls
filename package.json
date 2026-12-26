@@ -78,7 +78,10 @@
     "./ink-pin-code-entry": "./controls/ink-pin-code-entry.js",
     "./ink-editable-label": "./controls/ink-editable-label.js",
     "./ink-inline-number-edit": "./controls/ink-inline-number-edit.js",
-    "./ink-date-choice": "./controls/ink-date-choice.js"
+    "./ink-date-choice": "./controls/ink-date-choice.js",
+    "./ink-time-choice": "./controls/ink-time-choice.js",
+    "./ink-dismiss-notice": "./controls/ink-dismiss-notice.js",
+    "./ink-progress-bar": "./controls/ink-progress-bar.js"
   },
   "files": [
     "controls",
