@@ -42,4 +42,8 @@
 | Impact Stepper | Bounded native buttons | numeral slams into window | reversing direction reverses motion |
 | Twin Handle Range | Constrained sliders | ZIP and WHAM travel each real handle | preserves non-overlap |
 
+| Volume Range | Native range | wave bars and RUMBLE/ROAR scale | level zero quiet |
+| Zoom Range | Native range | ZOOM scales to exact value | zoom out shrinks type |
+| Percent Dial | Native range | KLIK sweeps clockwise | moves backwards with value |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
