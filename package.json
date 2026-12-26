@@ -24,7 +24,10 @@
     "./ink-visibility-toggle": "./controls/ink-visibility-toggle.js",
     "./ink-lock-toggle": "./controls/ink-lock-toggle.js",
     "./ink-undo-action": "./controls/ink-undo-action.js",
-    "./ink-radio": "./controls/ink-radio.js"
+    "./ink-radio": "./controls/ink-radio.js",
+    "./ink-panel-segmented-selector": "./controls/ink-panel-segmented-selector.js",
+    "./ink-dropdown-impact": "./controls/ink-dropdown-impact.js",
+    "./ink-option-chips": "./controls/ink-option-chips.js"
   },
   "files": [
     "controls",
