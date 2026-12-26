@@ -53,5 +53,23 @@ export const ITEMS=[
     "tag": "ink-double-tap-action",
     "title": "Double Tap Action",
     "description": "A two-beat TAP/BAM! sequence requires two actual presses before recording an activation."
+  },
+  {
+    "slug": "ink-favorite-star",
+    "tag": "ink-favorite-star",
+    "title": "Favorite Star",
+    "description": "An actual pressed-state favorite uses a star recoil and POP! lettering to reveal its state."
+  },
+  {
+    "slug": "ink-sound-preference",
+    "tag": "ink-sound-preference",
+    "title": "Sound Preference",
+    "description": "A native switch morphs visual SHH and ON! lettering next to a wave graphic; no actual audio dependency."
+  },
+  {
+    "slug": "ink-visibility-toggle",
+    "tag": "ink-visibility-toggle",
+    "title": "Visibility Toggle",
+    "description": "The moving SHUT/FWIP! panel reveals or hides real content, following a true expanded state."
   }
 ];
