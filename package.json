@@ -81,7 +81,10 @@
     "./ink-date-choice": "./controls/ink-date-choice.js",
     "./ink-time-choice": "./controls/ink-time-choice.js",
     "./ink-dismiss-notice": "./controls/ink-dismiss-notice.js",
-    "./ink-progress-bar": "./controls/ink-progress-bar.js"
+    "./ink-progress-bar": "./controls/ink-progress-bar.js",
+    "./ink-circular-progress": "./controls/ink-circular-progress.js",
+    "./ink-status-badge": "./controls/ink-status-badge.js",
+    "./ink-toast-trigger": "./controls/ink-toast-trigger.js"
   },
   "files": [
     "controls",
