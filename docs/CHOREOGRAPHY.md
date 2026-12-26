@@ -22,4 +22,8 @@
 | Undo Action | Reversible local state | arrow and lettering flip with state | redo restores state |
 | Ink Radio | Native group | CHK stamp slides beneath chosen option | tracks keyboard or pointer choice |
 
+| Panel Segmented Selector | Native radios | SWISH panel moves beneath selected width | reverses to any choice |
+| Dropdown Impact | Disclosure and choice buttons | FWIP tilts and strip unfolds | Escape closes and restores focus |
+| Option Chips | Native checkboxes | individual TK seals fall into chosen chips | unchecking retracts seal |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
