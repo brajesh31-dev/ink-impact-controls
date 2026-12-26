@@ -60,7 +60,10 @@
     "./ink-mobile-menu": "./controls/ink-mobile-menu.js",
     "./ink-search-reveal": "./controls/ink-search-reveal.js",
     "./ink-drawer-trigger": "./controls/ink-drawer-trigger.js",
-    "./ink-modal-confirm": "./controls/ink-modal-confirm.js"
+    "./ink-modal-confirm": "./controls/ink-modal-confirm.js",
+    "./ink-tooltip-pop": "./controls/ink-tooltip-pop.js",
+    "./ink-popover-toggle": "./controls/ink-popover-toggle.js",
+    "./ink-step-progress": "./controls/ink-step-progress.js"
   },
   "files": [
     "controls",
