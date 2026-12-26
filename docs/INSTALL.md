@@ -50,6 +50,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Zoom Range | npm install @brajesh31-dev/ink-zoom-range |
 | Percent Dial | npm install @brajesh31-dev/ink-percent-dial |
 
+| Drag Split Compare | npm install @brajesh31-dev/ink-drag-split-compare |
+| Bounded Counter | npm install @brajesh31-dev/ink-bounded-counter |
+| Quantity Stepper | npm install @brajesh31-dev/ink-quantity-stepper |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
