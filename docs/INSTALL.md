@@ -30,6 +30,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Dropdown Impact | npm install @brajesh31-dev/ink-dropdown-impact |
 | Option Chips | npm install @brajesh31-dev/ink-option-chips |
 
+| Multi-choice Tokens | npm install @brajesh31-dev/ink-multi-choice-tokens |
+| Focus Radio Group | npm install @brajesh31-dev/ink-focus-radio-group |
+| Rating Stars | npm install @brajesh31-dev/ink-rating-stars |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
