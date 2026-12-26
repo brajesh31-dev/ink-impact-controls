@@ -62,6 +62,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Two-value Balance | npm install @brajesh31-dev/ink-two-value-balance |
 | Sortable Chips | npm install @brajesh31-dev/ink-sortable-chips |
 
+| Accordion Slash | npm install @brajesh31-dev/ink-accordion-slash |
+| Disclosure Triangle | npm install @brajesh31-dev/ink-disclosure-triangle |
+| Motion Tabs | npm install @brajesh31-dev/ink-motion-tabs |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
