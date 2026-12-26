@@ -78,4 +78,8 @@
 | Back to Top | Native scroll action | ZIP arrow rises | respects reduced motion |
 | Character Counter | Native textarea | TAP/STOP cue follows true length | clearing shrinks fill |
 
+| Clearable Input | Native text input and clear button | ERASE slash crosses field | focus returns to cleared input |
+| Password Reveal | Native password input | PEEK/SHUT flips with visibility | preserves underlying value |
+| Validation Input | Native email input | WAIT/CHK/NOPE stamp follows validity | updates on real edits |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
