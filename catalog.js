@@ -349,7 +349,8 @@ export const ITEMS=[
     "slug": "ink-clearable-input",
     "tag": "ink-clearable-input",
     "title": "Clearable Input",
-    "description": "ERASE! ink slash crosses a real text field when its current value is cleared."
+    "description": "ERASE! ink slash crosses a real text field when its current value is cleared.",
+    "version": 2
   },
   {
     "slug": "ink-password-reveal",
@@ -380,5 +381,23 @@ export const ITEMS=[
     "tag": "ink-copy-button",
     "title": "Copy Button",
     "description": "CLIK/COPIED/NOPE reflects the actual local clipboard result without fake success."
+  },
+  {
+    "slug": "ink-file-input",
+    "tag": "ink-file-input",
+    "title": "File Input",
+    "description": "DROP! reveals a real local filename ticket and supports removal; nothing is uploaded."
+  },
+  {
+    "slug": "ink-textarea-expand",
+    "tag": "ink-textarea-expand",
+    "title": "Textarea Expand",
+    "description": "STRETCH/FOLD enlarges a real editor without changing its underlying text."
+  },
+  {
+    "slug": "ink-pin-code-entry",
+    "tag": "ink-pin-code-entry",
+    "title": "PIN Code Entry",
+    "description": "TIK stamps each filled digit cell from a real numeric input; no verification or network."
   }
 ];
