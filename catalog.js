@@ -326,5 +326,23 @@ export const ITEMS=[
     "tag": "ink-step-progress",
     "title": "Step Progress",
     "description": "GO! points at the exact current step and reverses as the user moves back."
+  },
+  {
+    "slug": "ink-carousel-controls",
+    "tag": "ink-carousel-controls",
+    "title": "Carousel Controls",
+    "description": "SWISH! moves the actual three-frame strip in either direction."
+  },
+  {
+    "slug": "ink-back-to-top",
+    "tag": "ink-back-to-top",
+    "title": "Back to Top",
+    "description": "A ZIP arrow recoils upward while the native scroll request returns to the top."
+  },
+  {
+    "slug": "ink-character-counter",
+    "tag": "ink-character-counter",
+    "title": "Character Counter",
+    "description": "TAP/HUSH/STOP lettering and the ink fill follow the actual note length."
   }
 ];
