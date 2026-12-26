@@ -39,7 +39,10 @@
     "./ink-choice-wheel": "./controls/ink-choice-wheel.js",
     "./ink-choice-grid": "./controls/ink-choice-grid.js",
     "./ink-impact-stepper": "./controls/ink-impact-stepper.js",
-    "./ink-twin-handle-range": "./controls/ink-twin-handle-range.js"
+    "./ink-twin-handle-range": "./controls/ink-twin-handle-range.js",
+    "./ink-volume-range": "./controls/ink-volume-range.js",
+    "./ink-zoom-range": "./controls/ink-zoom-range.js",
+    "./ink-percent-dial": "./controls/ink-percent-dial.js"
   },
   "files": [
     "controls",
