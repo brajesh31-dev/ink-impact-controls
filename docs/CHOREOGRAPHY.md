@@ -54,4 +54,8 @@
 | Horizontal Scrubber | Native range | SKRR playhead slides through frames | reverses with value |
 | Color Hue Slider | Native range | CHROMA changes hue | exact numeric choice |
 
+| Discrete Step Range | Native five-step range | CHK travels through discrete cells | follows exact compression level |
+| Two-value Balance | Native slider | TEETER beam physically balances amounts | preserves total 100 |
+| Sortable Chips | Reorder buttons and drag | SHUF chip moves into true order | keyboard reverses reorder |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
