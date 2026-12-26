@@ -58,4 +58,8 @@
 | Two-value Balance | Native slider | TEETER beam physically balances amounts | preserves total 100 |
 | Sortable Chips | Reorder buttons and drag | SHUF chip moves into true order | keyboard reverses reorder |
 
+| Accordion Slash | Disclosure button | SLASH flips and panel expands | reverse fold hides real slot |
+| Disclosure Triangle | Native button | PEEK marker rotates | returns when notes hidden |
+| Motion Tabs | ARIA tablist | SWISH trace follows selected tab | arrow keys follow real panel |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
