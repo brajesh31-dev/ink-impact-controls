@@ -14,4 +14,8 @@
 | Press Hold | Timed pointer or keyboard hold | lettering charges with real duration | early release cancels; complete release triggers |
 | Double Tap Action | Two discrete presses | TAP beat arms, BAM lands only on second press | timeout returns to idle |
 
+| Favorite Star | Pressed-state favorite button | POP lettering appears as star rebounds | mark and lettering retract |
+| Sound Preference | Native switch | SHH shrinks; ON! expands with waves | reversible change, no audio playback |
+| Visibility Toggle | Native disclosure button | moving SHUT/FWIP panel reveals content | slide shut and hide content |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
