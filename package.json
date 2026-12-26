@@ -45,7 +45,10 @@
     "./ink-percent-dial": "./controls/ink-percent-dial.js",
     "./ink-drag-split-compare": "./controls/ink-drag-split-compare.js",
     "./ink-bounded-counter": "./controls/ink-bounded-counter.js",
-    "./ink-quantity-stepper": "./controls/ink-quantity-stepper.js"
+    "./ink-quantity-stepper": "./controls/ink-quantity-stepper.js",
+    "./ink-time-range": "./controls/ink-time-range.js",
+    "./ink-horizontal-scrubber": "./controls/ink-horizontal-scrubber.js",
+    "./ink-color-hue-slider": "./controls/ink-color-hue-slider.js"
   },
   "files": [
     "controls",
