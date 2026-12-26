@@ -18,7 +18,10 @@
     "./ink-fold-check": "./controls/ink-fold-check.js",
     "./ink-split-confirm": "./controls/ink-split-confirm.js",
     "./ink-press-hold": "./controls/ink-press-hold.js",
-    "./ink-double-tap-action": "./controls/ink-double-tap-action.js"
+    "./ink-double-tap-action": "./controls/ink-double-tap-action.js",
+    "./ink-favorite-star": "./controls/ink-favorite-star.js",
+    "./ink-sound-preference": "./controls/ink-sound-preference.js",
+    "./ink-visibility-toggle": "./controls/ink-visibility-toggle.js"
   },
   "files": [
     "controls",
