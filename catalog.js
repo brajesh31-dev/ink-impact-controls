@@ -435,5 +435,23 @@ export const ITEMS=[
     "tag": "ink-progress-bar",
     "title": "Progress Bar",
     "description": "ZOOM/DONE moves with real progress and accessible numeric status."
+  },
+  {
+    "slug": "ink-circular-progress",
+    "tag": "ink-circular-progress",
+    "title": "Circular Progress",
+    "description": "RUSH! orbits the actual progress ring with precise accessibility state."
+  },
+  {
+    "slug": "ink-status-badge",
+    "tag": "ink-status-badge",
+    "title": "Status Badge",
+    "description": "SKETCH/CHECK/DONE stamps follow the explicitly selected local status."
+  },
+  {
+    "slug": "ink-toast-trigger",
+    "tag": "ink-toast-trigger",
+    "title": "Toast Trigger",
+    "description": "PING/POP opens a truthful local reminder that can be dismissed."
   }
 ];
