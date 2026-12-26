@@ -236,5 +236,23 @@ export const ITEMS=[
     "tag": "ink-color-hue-slider",
     "title": "Color Hue Slider",
     "description": "CHROMA! ink color and the angled marker precisely track the accent hue."
+  },
+  {
+    "slug": "ink-discrete-step-range",
+    "tag": "ink-discrete-step-range",
+    "title": "Discrete Step Range",
+    "description": "CHK! moves between five real compression levels as the discrete cells fill."
+  },
+  {
+    "slug": "ink-two-value-balance",
+    "tag": "ink-two-value-balance",
+    "title": "Two-value Balance",
+    "description": "TEETER! sits over a physical balance beam with a conserved 100-point allocation."
+  },
+  {
+    "slug": "ink-sortable-chips",
+    "tag": "ink-sortable-chips",
+    "title": "Sortable Chips",
+    "description": "SHUF! chips move by pointer dragging or accessible up/down controls, preserving order."
   }
 ];
