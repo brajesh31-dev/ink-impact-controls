@@ -10,4 +10,8 @@
 | Recoil Toggle | Native pressed-state button | POW lettering recoils with an exaggerated squash | POP restores resting panel |
 | Fold Check | Native checkbox | paper FLIP flap hinges backward to reveal CHK | flap closes on uncheck |
 
+| Split Confirm | Native radio selection | YES/NO slanted panel splits move to chosen option | switching selection reverses panel |
+| Press Hold | Timed pointer or keyboard hold | lettering charges with real duration | early release cancels; complete release triggers |
+| Double Tap Action | Two discrete presses | TAP beat arms, BAM lands only on second press | timeout returns to idle |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
