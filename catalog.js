@@ -91,5 +91,23 @@ export const ITEMS=[
     "title": "Ink Radio",
     "description": "A CHK! stamp travels underneath the chosen option in a true keyboard-operable radio group.",
     "version": 2
+  },
+  {
+    "slug": "ink-panel-segmented-selector",
+    "tag": "ink-panel-segmented-selector",
+    "title": "Panel Segmented Selector",
+    "description": "A slanted SWISH panel slides underneath the active native radio, tracking actual layout width."
+  },
+  {
+    "slug": "ink-dropdown-impact",
+    "tag": "ink-dropdown-impact",
+    "title": "Dropdown Impact",
+    "description": "FWIP! lettering tilts and an options strip unfolds to select a real sort preference."
+  },
+  {
+    "slug": "ink-option-chips",
+    "tag": "ink-option-chips",
+    "title": "Option Chips",
+    "description": "Individual tiny TK! seals drop into actual checked chips; removing a choice reverses the seal."
   }
 ];
