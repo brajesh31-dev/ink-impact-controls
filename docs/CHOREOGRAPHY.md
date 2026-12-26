@@ -18,4 +18,8 @@
 | Sound Preference | Native switch | SHH shrinks; ON! expands with waves | reversible change, no audio playback |
 | Visibility Toggle | Native disclosure button | moving SHUT/FWIP panel reveals content | slide shut and hide content |
 
+| Lock Toggle | Native switch | CLACK letters land over latch | reverses open |
+| Undo Action | Reversible local state | arrow and lettering flip with state | redo restores state |
+| Ink Radio | Native group | CHK stamp slides beneath chosen option | tracks keyboard or pointer choice |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
