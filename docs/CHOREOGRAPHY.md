@@ -30,4 +30,8 @@
 | Focus Radio Group | Native vertical radio choices | ZOOM cursor travels between rows | follows keyboard or pointer |
 | Rating Stars | Native rating radios | KIRAN follows exact selected star | filling reverses with lower rating |
 
+| Color Swatch | Native color radios | SPLAT chooses ink color | moves back with selection |
+| Two-option Flip | Pressed button | lettering flips on physical hinge | reverse turn restores front |
+| Three-way Mode Switch | Native radio choices | SHH/KLIK/ZAP moves along track | follows exact mode |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
