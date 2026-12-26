@@ -290,5 +290,23 @@ export const ITEMS=[
     "tag": "ink-mobile-menu",
     "title": "Mobile Menu",
     "description": "FWIP/KRAK follows the real navigation disclosure as three bars turn into a cross."
+  },
+  {
+    "slug": "ink-search-reveal",
+    "tag": "ink-search-reveal",
+    "title": "Search Reveal",
+    "description": "ZIP/SWISH expands a real search field, with Escape and retained form text."
+  },
+  {
+    "slug": "ink-drawer-trigger",
+    "tag": "ink-drawer-trigger",
+    "title": "Drawer Trigger",
+    "description": "YANK! shifts the handle as an actual supplemental drawer appears or closes."
+  },
+  {
+    "slug": "ink-modal-confirm",
+    "tag": "ink-modal-confirm",
+    "title": "Modal Confirm",
+    "description": "WAIT/BAM marks a real native modal and an explicit local confirmation."
   }
 ];
