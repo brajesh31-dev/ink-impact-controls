@@ -42,6 +42,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Indeterminate Checkbox | npm install @brajesh31-dev/ink-indeterminate-checkbox |
 | Choice Wheel | npm install @brajesh31-dev/ink-choice-wheel |
 
+| Choice Grid | npm install @brajesh31-dev/ink-choice-grid |
+| Impact Stepper | npm install @brajesh31-dev/ink-impact-stepper |
+| Twin Handle Range | npm install @brajesh31-dev/ink-twin-handle-range |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
