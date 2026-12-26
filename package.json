@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/ink-impact-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained typography-driven manga UI controls",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ink-impact-controls.git"
+  },
+  "exports": {
+    "./ink-snap-toggle": "./controls/ink-snap-toggle.js",
+    "./ink-impact-check": "./controls/ink-impact-check.js",
+    "./ink-slash-range": "./controls/ink-slash-range.js"
+  },
+  "files": [
+    "controls",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "catalog.js",
+    "demo.html"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:release": "node scripts/pack-release.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
