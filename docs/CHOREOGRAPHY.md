@@ -66,4 +66,8 @@
 | Pagination Flip | Native page buttons | number turns like paper | prior page flips opposite |
 | Mobile Menu | Native menu disclosure | bars transform to cross with FWIP/KRAK | Escape closes and restores focus |
 
+| Search Reveal | Native disclosure and search input | ZIP unfolds field | Escape hides and restores focus |
+| Drawer Trigger | Native disclosure | YANK handle slides | closes with Escape or button |
+| Modal Confirm | Native dialog | BAM frame enters on opening | Cancel/Escape leave state untouched |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
