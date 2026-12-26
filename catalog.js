@@ -102,12 +102,31 @@ export const ITEMS=[
     "slug": "ink-dropdown-impact",
     "tag": "ink-dropdown-impact",
     "title": "Dropdown Impact",
-    "description": "FWIP! lettering tilts and an options strip unfolds to select a real sort preference."
+    "description": "FWIP! lettering tilts and an options strip unfolds to select a real sort preference.",
+    "version": 2
   },
   {
     "slug": "ink-option-chips",
     "tag": "ink-option-chips",
     "title": "Option Chips",
     "description": "Individual tiny TK! seals drop into actual checked chips; removing a choice reverses the seal."
+  },
+  {
+    "slug": "ink-multi-choice-tokens",
+    "tag": "ink-multi-choice-tokens",
+    "title": "Multi-choice Tokens",
+    "description": "SNAP! marks and a three-tick meter track actual selected state tokens."
+  },
+  {
+    "slug": "ink-focus-radio-group",
+    "tag": "ink-focus-radio-group",
+    "title": "Focus Radio Group",
+    "description": "A manga ZOOM! cursor travels vertically between actual native radio choices."
+  },
+  {
+    "slug": "ink-rating-stars",
+    "tag": "ink-rating-stars",
+    "title": "Rating Stars",
+    "description": "A KIRAN! caption tracks the exact selected star rating, with visible progressive fill."
   }
 ];
