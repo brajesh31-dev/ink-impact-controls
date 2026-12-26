@@ -18,6 +18,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Press Hold | npm install @brajesh31-dev/ink-press-hold |
 | Double Tap Action | npm install @brajesh31-dev/ink-double-tap-action |
 
+| Favorite Star | npm install @brajesh31-dev/ink-favorite-star |
+| Sound Preference | npm install @brajesh31-dev/ink-sound-preference |
+| Visibility Toggle | npm install @brajesh31-dev/ink-visibility-toggle |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
