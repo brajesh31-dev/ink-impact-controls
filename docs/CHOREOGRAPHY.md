@@ -102,4 +102,8 @@
 | Status Badge | Native status select | SKETCH/CHECK/DONE form local stamp | selection changes badge |
 | Toast Trigger | Native show/dismiss buttons | POP reminder enters only on request | dismiss hides |
 
+| Countdown | Start/pause/reset buttons | TIK TAK follows monotonic countdown | pause preserves remaining time |
+| Stopwatch | Start/pause/reset buttons | DASH pulses only when running | pause preserves elapsed |
+| Skeleton Preference | Native switch | ON/OFF controls local shimmer | static in reduced-motion |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
