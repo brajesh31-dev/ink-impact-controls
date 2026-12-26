@@ -1,0 +1,19 @@
+/** Ink Lock Toggle — Brajesh Kumar, MIT. Fictional local lock preference only. */
+export class InkLockToggle extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['checked','disabled','label'];#form;#on=false;#default=false;#ready=false;
+ constructor(){super();this.#form=this.attachInternals();let s=this.attachShadow({mode:'open'});s.innerHTML=`<style>
+ :host{display:inline-flex;color:#171719;font:14px system-ui,sans-serif;max-width:100%}*{box-sizing:border-box}
+ label{display:flex;gap:13px;align-items:center;cursor:pointer}.lock{width:104px;height:72px;position:relative;flex:none;isolation:isolate;overflow:hidden}
+ input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0;z-index:6}
+ .body{position:absolute;inset:33px 20px 5px;background:#fffbed;border:3px solid #151515;box-shadow:3px 3px #151515;display:grid;place-items:center;z-index:3}
+ .body:before{content:'';width:8px;height:12px;background:#151515;clip-path:polygon(0 0,100% 0,75% 45%,100% 100%,0 100%,25% 45%)}
+ .shackle{position:absolute;width:41px;height:45px;left:31px;top:5px;border:7px solid #151515;border-bottom:0;border-radius:25px 25px 0 0;transform-origin:8px 36px;transform:translateY(-3px) rotate(-26deg);transition:transform .35s cubic-bezier(.2,.75,.3,1);z-index:2;background:transparent}
+ .word{position:absolute;top:28px;left:6px;right:5px;z-index:4;transform:translateX(-18px) rotate(-12deg) scale(.4);opacity:0;transition:opacity .2s,transform .32s;font:1000 20px/.85 Impact,'Arial Black',system-ui,sans-serif;color:#d72b26;letter-spacing:-.07em;text-align:center;text-shadow:2px 2px #fffbed;-webkit-text-stroke:.7px #151515;pointer-events:none}
+ .lock[data-on=true] .shackle{transform:translateY(1px) rotate(0)}.lock[data-on=true] .body{background:#ffe13d}.lock[data-on=true] .word{opacity:1;transform:translateX(0) rotate(-12deg) scale(1)}
+ input:focus-visible+.body{outline:3px solid #d72b26;outline-offset:4px}.title{font-weight:800}.state{display:block;font:700 10px monospace;color:#6a5d50;margin-top:3px;text-transform:uppercase}:host([disabled]) label{opacity:.5;cursor:default}
+ @media(prefers-reduced-motion:reduce){.shackle,.word{transition:none!important}}
+ </style><label><span class="lock" data-on="false"><input type="checkbox" role="switch"><span class="body" aria-hidden="true"></span><span class="shackle" aria-hidden="true"></span><span class="word" aria-hidden="true">CLACK!</span></span><span><span class="title">Lock preference</span><span class="state" aria-hidden="true">Unlocked</span></span></label>`;s.querySelector('input').onchange=e=>{this.#on=e.target.checked;this.#paint();this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}}
+ connectedCallback(){if(!this.#ready){this.#default=this.hasAttribute('checked');this.#on=this.#default;this.#ready=true}this.#paint()}attributeChangedCallback(name){if(name==='checked'){this.#default=this.hasAttribute('checked');this.#on=this.#default}if(this.shadowRoot)this.#paint()}get value(){return this.#on?'locked':'unlocked'}set value(v){this.#on=v==='locked';this.#paint()}get checked(){return this.#on}set checked(v){this.#on=!!v;this.#paint()}formDisabledCallback(d){this.#paint(d)}formResetCallback(){this.checked=this.#default}formStateRestoreCallback(v){this.value=v}
+ #paint(d=this.hasAttribute('disabled')||this.matches(':disabled')){let s=this.shadowRoot,i=s.querySelector('input');i.checked=this.#on;i.disabled=d;i.setAttribute('aria-label',this.getAttribute('label')||'Lock preference');s.querySelector('.title').textContent=this.getAttribute('label')||'Lock preference';s.querySelector('.lock').dataset.on=String(this.#on);s.querySelector('.state').textContent=this.#on?'Locked':'Unlocked';this.#form.setFormValue(this.value)}
+}
+if(!customElements.get('ink-lock-toggle'))customElements.define('ink-lock-toggle',InkLockToggle);
