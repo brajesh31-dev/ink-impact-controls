@@ -90,6 +90,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Tag Input | npm install @brajesh31-dev/ink-tag-input |
 | Copy Button | npm install @brajesh31-dev/ink-copy-button |
 
+| File Input | npm install @brajesh31-dev/ink-file-input |
+| Textarea Expand | npm install @brajesh31-dev/ink-textarea-expand |
+| PIN Code Entry | npm install @brajesh31-dev/ink-pin-code-entry |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
