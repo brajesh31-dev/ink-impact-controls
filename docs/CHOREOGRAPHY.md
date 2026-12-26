@@ -62,4 +62,8 @@
 | Disclosure Triangle | Native button | PEEK marker rotates | returns when notes hidden |
 | Motion Tabs | ARIA tablist | SWISH trace follows selected tab | arrow keys follow real panel |
 
+| Breadcrumb Jump | Local location buttons | ZIP stroke tracks hierarchy | reverse selects ancestor |
+| Pagination Flip | Native page buttons | number turns like paper | prior page flips opposite |
+| Mobile Menu | Native menu disclosure | bars transform to cross with FWIP/KRAK | Escape closes and restores focus |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
