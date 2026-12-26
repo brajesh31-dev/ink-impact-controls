@@ -146,5 +146,23 @@ export const ITEMS=[
     "tag": "ink-three-way-mode-switch",
     "title": "Three-way Mode Switch",
     "description": "SHH/KLIK/ZAP lettering physically travels between native detail-mode choices."
+  },
+  {
+    "slug": "ink-select-all",
+    "tag": "ink-select-all",
+    "title": "Select All",
+    "description": "A SWEEP! mark selects all real checkboxes, and MIX! shows partial selection."
+  },
+  {
+    "slug": "ink-indeterminate-checkbox",
+    "tag": "ink-indeterminate-checkbox",
+    "title": "Indeterminate Checkbox",
+    "description": "A DASH stroke joins a second slash to form a check, then retracts to empty."
+  },
+  {
+    "slug": "ink-choice-wheel",
+    "tag": "ink-choice-wheel",
+    "title": "Choice Wheel",
+    "description": "WHIP! typography rotates around a compass dial to indicate the actual chosen direction."
   }
 ];
