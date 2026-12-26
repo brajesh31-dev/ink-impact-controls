@@ -98,4 +98,8 @@
 | Dismiss Notice | Dismiss/undo buttons | PING exits and REWIND restores | retains notice |
 | Progress Bar | ARIA progressbar and bounded controls | ZOOM/DONE tracks true progress | can decrease |
 
+| Circular Progress | ARIA progressbar | RUSH marker orbits true progress | reverses with decrease |
+| Status Badge | Native status select | SKETCH/CHECK/DONE form local stamp | selection changes badge |
+| Toast Trigger | Native show/dismiss buttons | POP reminder enters only on request | dismiss hides |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
