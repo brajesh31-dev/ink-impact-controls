@@ -106,4 +106,8 @@
 | Stopwatch | Start/pause/reset buttons | DASH pulses only when running | pause preserves elapsed |
 | Skeleton Preference | Native switch | ON/OFF controls local shimmer | static in reduced-motion |
 
+| Tabular Sort | Native table-sort button | ZIP rotates as sort reverses | stable numeric tie order |
+| Filter Reset | Native checkboxes and reset | SWEEP clears actual filters | reset restores defaults |
+| List Selection | Native checkboxes | CHK stamps selected items | deselect removes tray item |
+
 Reduced motion preserves readable state and skips transitional effects. Each interaction remains usable with native keyboard controls.
