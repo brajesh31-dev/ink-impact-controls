@@ -106,6 +106,10 @@ Once a verified release is published to GitHub Packages, the individual commands
 | Status Badge | npm install @brajesh31-dev/ink-status-badge |
 | Toast Trigger | npm install @brajesh31-dev/ink-toast-trigger |
 
+| Countdown | npm install @brajesh31-dev/ink-countdown |
+| Stopwatch | npm install @brajesh31-dev/ink-stopwatch |
+| Skeleton Preference | npm install @brajesh31-dev/ink-skeleton-preference |
+
 Umbrella: `npm install @brajesh31-dev/ink-impact-controls`.
 
 GitHub Packages access may require authentication. No npmjs staging or publication is performed.
