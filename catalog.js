@@ -128,5 +128,23 @@ export const ITEMS=[
     "tag": "ink-rating-stars",
     "title": "Rating Stars",
     "description": "A KIRAN! caption tracks the exact selected star rating, with visible progressive fill."
+  },
+  {
+    "slug": "ink-color-swatch",
+    "tag": "ink-color-swatch",
+    "title": "Color Swatch",
+    "description": "SPLAT! moves to the selected ink swatch and takes its actual color."
+  },
+  {
+    "slug": "ink-two-option-flip",
+    "tag": "ink-two-option-flip",
+    "title": "Two-option Flip",
+    "description": "A physical typographic hinge flips between actual front and back preferences."
+  },
+  {
+    "slug": "ink-three-way-mode-switch",
+    "tag": "ink-three-way-mode-switch",
+    "title": "Three-way Mode Switch",
+    "description": "SHH/KLIK/ZAP lettering physically travels between native detail-mode choices."
   }
 ];
